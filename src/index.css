@@ -7,6 +7,14 @@
   --color-dark: #ff922b;
 }
 
+h2,
+h3,
+label,
+p {
+  pointer-events: none;
+  cursor: default;
+}
+
 * {
   margin: 0;
   padding: 0;

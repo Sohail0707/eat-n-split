@@ -4,7 +4,7 @@ const initialFriends = [
   {
     id: 118836,
     name: "Clark",
-    image: "https://i.pravatar.cc/64?u=118836",
+    image: "https://i.pravatar.cc/64?u=116836",
     balance: -7,
   },
   {
@@ -152,14 +152,14 @@ function FormAddFriend({ onAddFriend }) {
 
   return (
     <form className="form-add-friend" onSubmit={handleSubmit}>
-      <label>Friend name</label>
+      <label>Friend's name</label>
       <input
         type="text"
         value={name}
         onChange={(e) => setName(e.target.value)}
       />
 
-      <label>Image URL</label>
+      <label>🖼️Image URL</label>
       <input
         type="text"
         value={image}
@@ -218,7 +218,7 @@ function FormSplitBill({ selectedFriend, onSplitBill }) {
         <option value="friend">{selectedFriend.name}</option>
       </select>
 
-      <Button>Add</Button>
+      <Button>Split</Button>
     </form>
   );
 }
